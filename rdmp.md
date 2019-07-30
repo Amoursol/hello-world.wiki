@@ -1,18 +1,18 @@
 # Story
 
-## Lowering the Barrier to Entry
+### Lowering the Barrier to Entry
 -	New modalities 
 -	New interaction models
 
-## Providing more ways to Access Dynamo
+### Providing more ways to Access Dynamo
 -	New hosts
 
-## Enhancing the Foundation
+### Enhancing the Foundation
 -	Reliability
 -	Stability
 -	Performance
 
-## Exposing the Magic
+### Exposing the Magic
 
 
 
