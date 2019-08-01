@@ -1,4 +1,4 @@
-Hello everyone - For the first time ever, the Dynamo team is releasing a **Public Roadmap** to talk about the awesome new features and developments on Dynamo we're working on right now and into the near future! In this Roadmap you'll find out what we are working on for the next three months, where Dynamo is headed and why we chose this path.
+Hello everyone - For the first time ever, the Dynamo team is releasing a **Public Roadmap** to talk about the awesome new features and developments on Dynamo we're working on right now and into the near future! In this Roadmap you'll find out what we are working on for the next quarter, where Dynamo is headed and why we chose this path.
 
 But first, a quick caveat...
 
@@ -7,7 +7,10 @@ But first, a quick caveat...
 Which simply means we will do our best to adhere to this roadmap but make no promises to do so.
 
 ## What we are working on
-### Sharing
+### Enhancing the Sharing Experience
+Currently Dynamo doesn't tell you where to find missing package information when you receive a graph from a colleague, friend, forum and the like. Historically it has been up to you to figure out where those missing packages came from, either through trial and error or a little digging on the forums.
+
+We want to get rid of the ambiguity and inefficient time spend of the days of old! We're a
 ### Stability
 ### Performance
 ### Expansion
