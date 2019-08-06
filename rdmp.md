@@ -22,7 +22,14 @@ DesignScript currently has a few nuanced crashes that impede user exploration an
 We are also investigating memory leak issues that specifically target progressive slowdown which becomes apparent the longer you are working inside Dynamo. The workaround at present is to restart Dynamo, its host (Such as Revit) or in bad cases - your entire machine. This is far from an ideal workflow so we are looking to both discover and implement improvements. 
 
 ### Performance
-### Expansion
+Dynamo performs very well in some context's, but not so well at others. We're going to automate our Performance checks using the Performance API we build in Q2 this year to benchmark each build of Dynamo against the previous stable build. This gives us clear information on when and where performance takes a hit - and the ability to fix the problem!
+
+We also see Dynamo performing very well in our tests and small use cases - but struggling at scale. We want to collect and profile real-world workflows to understand where scale is a problem in Dynamo and target fixes that improve their performance.
+
+### Community
+We want to Dynamo to be as accessible and valuable as possible so we are working on documentation that helps those who want to integrate Dynamo into another product on their journey. You should be seeing more Dynamo in more places in the not to distant future!
+
+To better support the Dynamo community, we will be actively responding to and pulling into our task backlog all PR's and triaging Github issues - targeting a 2 day response time. We are also releasing _this public roadmap_ for the first time as we double down on the Open Source nature of Dynamo and are committed to being transparent in our actions and communication around Dynamo and it's future. 
 
 ## Where Dynamo is headed
 
