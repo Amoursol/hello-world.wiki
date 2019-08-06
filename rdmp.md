@@ -32,5 +32,17 @@ We want to Dynamo to be as accessible and valuable as possible so we are working
 To better support the Dynamo community, we will be actively responding to and pulling into our task backlog all PR's and triaging Github issues - targeting a 2 day response time. We are also releasing _this public roadmap_ for the first time as we double down on the Open Source nature of Dynamo and are committed to being transparent in our actions and communication around Dynamo and it's future. 
 
 ## Where Dynamo is headed
+### Direction
+We are committed to creating a stable, performant, trustworthy and reliable experience inside Dynamo. We want Dynamo to simply work in a consistent way every single time, without crashing and able to handle graphs of any scale. Currently we do pretty well but have a lot of room to improve, especially in real-world use cases. 
+
+### Tick-Tock Strategy
+To balance the need to both grow Dynamo into the future (Feature additions and Modernization!) with foundational amendments (Stability, performance, reliability etc.) we are exploring using a _Tick Tock_ strategy. 
+
+In this strategy we will have a quarter focused on the *Future of Dynamo*; Where it can go, how we can evolve the product, how people use visual scripting and so on, followed by a quarter focused on *Improving what we have*; Making Dynamo more stable, performant, fixing major bugs and the like. The quarter following this will come full circle back to the _tick_ of the future. 
 
 ## Why we chose to focus on this work
+Customer feedback matters a lot to us - in fact, almost everything we do is focused around you! The Dynamo team spent a bunch of time this year going around the world collecting customer feedback through Europe, Southeast Asia, Oceania and North America in order to better get a pulse on the needs and wants of the community.
+
+Using this feedback, we have prioritized work this quarter (And the last) on changing Dynamo from being a great 1:1 tool into being a great 1:Many tool. We want Dynamo to work seamlessly within your organization, to live within a world where sharing content you create with your peers is effortless and to empower you to fix any issues that arise.
+
+Simply put, we are focusing upon making Dynamo more useful for you in your business and business partnerships. 
