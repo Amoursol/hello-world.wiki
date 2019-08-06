@@ -10,7 +10,11 @@ Which simply means we will do our best to adhere to this roadmap but make no pro
 ### Enhancing the Sharing Experience
 Currently Dynamo doesn't tell you where to find missing package information when you receive a graph from a colleague, friend, forum and the like. Historically it has been up to you to figure out where those missing packages came from, either through trial and error or a little digging on the forums.
 
-We want to get rid of the ambiguity and inefficient time spend of the days of old! We're a
+We want to get rid of this ambiguity and inefficient time spend of the days of old! So we have created an _Extensions Sidebar_ in Q2 of this year (Which is still in _Preview Mode_ so please [submit feedback](https://forum.dynamobim.com/t/call-for-feedback-on-extensions-on-dynamo-right-side-panel/35556) on the forum) that will house a **Package Dependency Extension**, which you can see a [preview of](https://forum.dynamobim.com/t/call-for-feedback-on-dynamo-graph-package-dependency-display/37229), that will tell you what packages are missing from your graph and allow you to install them directly from that panel.
+
+
+We're also working on discoverability inside the _Package Manager_ by adding a **Filter** that showcases what packages depend upon other software beyond Dynamo (Such as Revit, Civil 3D or Photoshop).
+
 ### Stability
 ### Performance
 ### Expansion
