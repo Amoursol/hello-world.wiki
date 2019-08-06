@@ -43,6 +43,6 @@ In this strategy we will have a quarter focused on the *Future of Dynamo*; Where
 ## Why we chose to focus on this work
 Customer feedback matters a lot to us - in fact, almost everything we do is focused around you! The Dynamo team spent a bunch of time this year going around the world collecting customer feedback through Europe, Southeast Asia, Oceania and North America in order to better get a pulse on the needs and wants of the community.
 
-Using this feedback, we have prioritized work this quarter (And the last) on changing Dynamo from being a great 1:1 tool into being a great 1:Many tool. We want Dynamo to work seamlessly within your organization, to live within a world where sharing content you create with your peers is effortless and to empower you to fix any issues that arise.
+Using this feedback, we have prioritized work this quarter (And the last) on changing Dynamo from being a great **1:1** tool into being a great **1:Many tool**. We want Dynamo to work seamlessly within your organization, to live within a world where sharing content you create with your peers is effortless and to empower you to fix any issues that arise.
 
 Simply put, we are focusing upon making Dynamo more useful for you in your business and business partnerships. 
