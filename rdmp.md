@@ -18,6 +18,6 @@ We're also working on discoverability inside the _Package Manager_ by adding a *
 ### Performance
 ### Expansion
 
-##Where Dynamo is headed
+## Where Dynamo is headed
 
-##Why we chose to focus on this work
+## Why we chose to focus on this work
