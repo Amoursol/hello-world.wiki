@@ -1,3 +1,5 @@
+![](https://github.com/Amoursol/hello-world/blob/master/dynamoPublicRoadmap_base.png)
+
 Hello everyone - For the first time ever, the Dynamo team is releasing a **Public Roadmap** to talk about the awesome new features and developments on Dynamo we're working on right now and into the near future! In this Roadmap you'll find out what we are working on for the next quarter, where Dynamo is headed and why we chose this path.
 
 But first, a quick caveat...
