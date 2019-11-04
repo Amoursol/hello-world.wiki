@@ -1,17 +1,16 @@
 ## collapsible markdown?
 
 
-<details><summary>CLICK ME</summary>	<details><summary>CLICK ME</summary>
-<p>	<p>
+<details><summary>CLICK ME</summary>
+<p>
+
+#### yes, hidden code blocks!
 
 
-#### yes, hidden code blocks!	#### yes, even hidden code blocks!
-
-
-```python	```python
+```python
 print("hello world!")	print("hello world!")
-```	```
+```
 
 
-</p>	</p>
-</details>	</details>
+</p>
+</details>
