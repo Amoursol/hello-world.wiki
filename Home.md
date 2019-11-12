@@ -77,8 +77,8 @@ In addition to this work on Dynamo’s core functionality, we are actively suppo
 Over the next few months we have some ‘keeping the lights on’ work that sits on top of our desire to deliver user focused features, so this particular Roadmap will be slightly less forward thinking and more foundational.
 In this vein, there are two primary concerns for functionality retention: 
 
-_* Making sure we keep the Geometry Library working in our host environments _
-_* Keeping the Background Geometry Preview working_
+* Making sure we keep the Geometry Library working in our host environments
+* Keeping the Background Geometry Preview working
 
 We want to ensure that your Dynamo experience year on year is seamless. As Autodesk contains an ecosystem of products, and we are part of that ecosystem, we need to test ourselves against a set of required features that span multiple products, contain potential conflicts between components and incorporate upgrades to these features.
 
