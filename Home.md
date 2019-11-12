@@ -72,13 +72,20 @@ In addition to this work on Dynamo’s core functionality, we are actively suppo
 
   
 
-## Item One
+## Keeping the Lights On
 
-Paragraph One = What we want you to do and problem
+Over the next few months we have some ‘keeping the lights on’ work that sits on top of our desire to deliver user focused features, so this particular Roadmap will be slightly less forward thinking and more foundational.
+In this vein, there are two primary concerns for functionality retention: 
+* Making sure we keep the Geometry Library working in our host environments 
+* Keeping the Background Geometry Preview working
 
-Paragraph Two = How we are going to do this
+We want to ensure that your Dynamo experience year on year is seamless. As Autodesk contains an ecosystem of products, and we are part of that ecosystem, we need to test ourselves against a set of required features that span multiple products, contain potential conflicts between components and incorporate upgrades to these features.
 
-Paragraph Three = ... item two if there is one.
+The first aspect of this is our Geometry Kernel which allows you to create geometry inside Dynamo. We want to make sure that geometry continues to work seamlessly for the yearly release cycle of our product range: Revit, Civil 3d, FormIt etc. We are working hard at incorporating changes made by the kernel team to Dynamo and this will result in not only a seamless transition, but also includes improvements and bug fixes to boot! Behind the scenes we are also working on modernizing the LibG codebase to make it both easier to maintain and improve.
+ 
+The second aspect of this is our Background Preview which is ran through the HelixToolkit. Our current iteration of Helix is a few years old now and requires a few older components, and while this is fine in and of itself, we are investigating upgrading Helix to make use of a whole slew of new improvements to Dynamos graphical pipeline. Expect to see better performance, smoother graphics through better anti-aliasing, shader improvements and camera angle pre-sets.
+
+
 
  
 
