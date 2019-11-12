@@ -4,6 +4,27 @@
 <details><summary>September 2019</summary>
 <p>
 
+<p align="center">
+  <img width="400" height="340" img src="https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/09/11/dynamoPublicRoadmap-square-standard.png">
+</p>
+
+Hello everyone - For the first time in a long time, the Dynamo team is releasing a **Public Roadmap** to talk about the awesome new features and developments on Dynamo we're working on right now and into the near future! In this Roadmap you'll find out what we are working on for the next quarter, where Dynamo is headed and why we chose this path.  
+
+ 
+
+But first, a quick caveat... 
+
+ 
+
+`Terms and Conditions: This Roadmap will make statements regarding our planned development efforts. These statements are not intended to be a promise or guarantee of future delivery of fixes, focus or features but merely reflect our current plans, which are subject to change. The Dynamo team intends, but assumes no obligation to, update this forward-looking roadmap to reflect events that occur or circumstances that exist or change after the date on which they were made.  `
+
+  
+
+Which simply means we will do our best to adhere to this roadmap but make no promises to do so. 
+
+ 
+
+
 # Setting the tone 
 
  
@@ -177,6 +198,7 @@ This public roadmap is driving us towards a future where Dynamo provides a simpl
   
 
 The Dynamo Team 
+
 
 
 </p>
