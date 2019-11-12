@@ -1,7 +1,7 @@
 ## Previous Roadmaps
 
 
-<details><summary>Roadmap: September 2019</summary>
+<details><summary>September 2019</summary>
 <p>
 
 # Setting the tone 
