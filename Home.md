@@ -90,8 +90,28 @@ The first aspect of this is our **Geometry Kernel** which allows you to create g
 The second aspect of this is our **Background Preview** which is ran through the _HelixToolkit_. Our current iteration of _Helix_ is a few years old now and requires a few older components, and while this is fine in and of itself, we are investigating upgrading _Helix_ to make use of a whole slew of new improvements to Dynamo's graphical pipeline. Expect to see better performance, smoother graphics through better anti-aliasing, shader improvements and camera angle pre-sets.
 
 
+## Performing at a High Level
 
- 
+In the last quarter we focused on scale, empowering you through **TuneUp** and collecting and _profiling community collected workflows_. As with our last roadmap, we currently have a strong focus on the performance of Dynamo. Dynamo has a bunch of performance bottlenecks that we are looking at addressing into this quarter as well that will explore both tangible performance increases and a decoupling of events to parallelize Dynamo’s ability to compute.  
+
+With the report on collection and profiling of real-world workflows by _metaspace_ last quarter, we are consuming this report, prioritizing and investigating 3 workflows that effect most Dynamo users to then **improve at least one of these workflows**. Expect to see a noticeable improvement to how Dynamo feels and operates!
+
+We are also looking at comparisons between our virtual machine and AST (Abstract-syntax tree) interpreters to benchmark the performance of DesignScript and also improve our **internal documentation on the virtual machine** to better position ourselves for future work that directly benefits our customer base.
+
+## Using simpler language
+
+We want to ensure you have a seamless experience in Dynamo, but sometimes things go wrong. Currently, our error messages can be highly technical, jargon oriented or simply illegible to someone not from the field of computer science.
+
+Given that these errors will continue to crop up when nodes are used inappropriate or interesting ways, we are **re-writing the 30 most common error messages into layperson terms**, while retaining the old error message below for searchability. This rewrite will also come with a **clickable link that pops up the sidebar panel** with information on what that error means and how to best go about fixing it! 
+
+## Ongoing work
+
+Work is ongoing with TuneUp, with an MVP (Minimal viable product) slated for release this quarter that will allow you to see how long nodes take to execute in your graph. Initially being released via the _Package Manager_, this extension will eventually be wrapped up into Core Dynamo after enough time out in the wild to iron out any residual kinks. In order to enable this view extension, we have cleaned up our public facing API’s tethered to the profiling tool which will allow you, the community, to also build extensions using this feature!
+
+We are also wrapping up work on the **package dependency viewer** - name TBD. This viewer will allow a user to understand what packages their graph contains, install any missing packages directly from the extension and resolve any conflicting package states (i.e. where you have a version of the package that is different to the one used in the creation of the graph). 
+
+Extension developers will also be able to use **TuneUp** and the _DynamoSamples_ to understand how to write their own ViewExtension tests to create a more seamless experience for their extension users.
+
 
 
 # Where Dynamo is headed next 
