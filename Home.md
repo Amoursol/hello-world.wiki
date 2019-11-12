@@ -126,7 +126,7 @@ We are looking to make Dynamo **more powerful**. Not only are we continuing to l
 
 We are also exploring ways to make Dynamo **simpler**. We want Dynamo to be simpler to use, to lower the barrier to entry for new users and streamline the experience for existing ones. We are looking at cleaning up the user interactions within existing Dynamo, smoothing out the user interface and evolving the user experience through exploring what _visual programming_ could be - not the paradigms of the past, or where technology sits today, but what is possible within the overarching space of _workflow automation_ and _computational design_. We know there are many users out there who don't want to have to code, who simply want to improve their own work processes so we want to enable them to do that through Dynamo.
 
-We also want Dynamo to be **smarter**. This means looking into, and leveraging cutting edge technology and talking to the broader Autodesk ecosystem: We want Dynamo to play a strong part in _Connected BIM_, so we want Dynamo to break into this brave new world and provide a smart platform for the workflow automations and computational designs of the future. 
+We also want Dynamo to be **smarter**. This means looking into and leveraging the cutting edge technology of today as well as talking to the broader Autodesk ecosystem; we want Dynamo to break into this brave new world and provide a smart platform for the workflow automations and computational designs of the future.
 
  
 
