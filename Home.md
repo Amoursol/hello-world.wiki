@@ -141,9 +141,11 @@ This public roadmap is driving us towards a future where Dynamo provides a simpl
 
   
 
-The Dynamo Team 
+The Dynamo Team
 
-## collapsible markdown?
+
+
+## Previous Roadmaps
 
 
 <details><summary>Roadmap: September 2019</summary>
