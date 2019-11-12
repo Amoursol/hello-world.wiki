@@ -146,7 +146,7 @@ The Dynamo Team
 ## collapsible markdown?
 
 
-<details><summary>CLICK ME</summary>
+<details><summary>Roadmap: September 2019</summary>
 <p>
 
 #### yes, hidden code blocks!
