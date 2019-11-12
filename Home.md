@@ -74,13 +74,15 @@ In addition to this work on Dynamo’s core functionality, we are actively suppo
 
 ## Keeping the Lights On
 
-Over the next few months we have some ‘keeping the lights on’ work that sits on top of our desire to deliver user focused features, so this particular Roadmap will be slightly less forward thinking and more foundational.
+Over the next few months we have some _‘keeping the lights on’_ work that sits on top of our desire to deliver user focused features, so this particular Roadmap will be slightly less forward thinking and more foundational.
+
 In this vein, there are two primary concerns for functionality retention: 
 
 * Making sure we keep the Geometry Library working in our host environments
 * Keeping the Background Geometry Preview working
 
 We want to ensure that your Dynamo experience year on year is seamless. As Autodesk contains an ecosystem of products, and we are part of that ecosystem, we need to test ourselves against a set of required features that span multiple products, contain potential conflicts between components and incorporate upgrades to these features.
+
 
 
 The first aspect of this is our **Geometry Kernel** which allows you to create geometry inside Dynamo. We want to make sure that geometry continues to work seamlessly for the yearly release cycle of our product range: _Revit_, _Civil 3d_, _FormIt_ etc. We are working hard at incorporating changes made by the kernel team to Dynamo and this will result in not only a seamless transition, but also includes improvements and bug fixes to boot! Behind the scenes we are also working on **modernizing the LibG codebase** (our Geometry wrapper) to make it both easier to maintain and improve.
