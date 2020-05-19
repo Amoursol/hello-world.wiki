@@ -25,14 +25,14 @@ In addition to this work on Dynamo’s core functionality we are actively suppor
 - aspect by aspect
 
 ## Lending a Helping Hand
-As we push to extend Dynamo into new hosts and new environments, the complexity of how nodes interact with each other increases: Dynamo Core has many hundreds of nodes as does DynamoRevit as does DynamoCivil3d and so on. How do they all interact? What node is appropriate to use when? 
+As we push to extend Dynamo into new hosts and new environments, the complexity of how nodes interact with each other increases - Dynamo Core has many hundreds of nodes as does DynamoRevit as does DynamoCivil3d and so on. How do they all interact? What node is appropriate to use when? How can you, as a user understand what will actually work, or end up without warnings? 
 
-We want to make sure that the myriad of different connective potentials are not something you need to hold in your head because the potential for overwhelm is ... ouch. To that end, we are developing a **Nodal Autocomplete feature** that will  
+We hear your pain and want to make sure that Dynamo is as simple and easy to understand as possible. To lower, or even remove the mental gymnastics needed to keep track of these complexities we are working on a **Nodal Autocomplete MVP (Minimal viable product)** that will offer node suggestions to a user based on port chosen and curate the potential options to only those with viable types! Expect to see a phased release of this feature as we seek to remove frustration from your daily Dynamo use. 
 
 
 
 ## Performing at a High Level
-In the last quarter we focused on scale, empowering you through TuneUp (Our node runtime extension – set to be released early 2020) and collecting and profiling community collected workflows and we continue to have a strong focus on the performance of Dynamo. Dynamo has a bunch of performance bottlenecks that we are looking at starting to address in this quarter and we are exploring fixes to the interaction performance improvements at the user interface level, specific geometry performance improvements and improvements to the Virtual Machine that affect all graphs.
+
 
 With the report on collection and profiling of real-world workflows by metaspace last quarter, we are consuming this report this quarter, prioritizing and then investigating the top few workflows that effect most Dynamo users. We will then pick at least one of these workflows to improve, such as slowness when opening a graph, panning and zoom lag in the canvas or improving the creation speed of objects from Dynamo into a host - expect to see a noticeable improvement to how Dynamo feels and operates!
 
