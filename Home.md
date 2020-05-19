@@ -25,21 +25,11 @@ In addition to this work on Dynamo’s core functionality we are actively suppor
 - aspect by aspect
 
 ## Lending a Helping Hand
-Dynamo Core alone has a huge swathe of nodes, let alone all our host integrations such as Revit or Civil 3d, that can be explored that can be quite confusion to understand
+As we push to extend Dynamo into new hosts and new environments, the complexity of how nodes interact with each other increases: Dynamo Core has many hundreds of nodes as does DynamoRevit as does DynamoCivil3d and so on. How do they all interact? What node is appropriate to use when? 
 
-## Reinforcing the Foundations
-Over the next few months we have some keeping the lights on work that sits on top of our desire to deliver user-focused features which means this particular Roadmap will be slightly less forward thinking and more foundational.
+We want to make sure that the myriad of different connective potentials are not something you need to hold in your head because the potential for overwhelm is ... ouch. To that end, we are developing a **Nodal Autocomplete feature** that will  
 
-In this vein, there are two primary concerns for functionality retention and strengthening:
 
-* Making sure we keep the Geometry Library working in our host environments
-* Keeping the Background Geometry Preview working in Dynamo
-
-We want to ensure that your Dynamo experience year on year is seamless. As Autodesk contains an ecosystem of products, and we are part of that ecosystem, we need to test ourselves against a set of required features that span multiple products, contain potential conflicts between components and incorporate upgrades to these features.
-
-The first aspect of this is our geometry kernel which allows you to create geometry inside of Dynamo. We want to make sure that geometry continues to work seamlessly for the yearly release cycle of our product range: Revit, Civil 3d, FormIt etc. So, we are working hard at incorporating changes made by the kernel team into Dynamo and this will result in not only a seamless transition, but also includes improvements and bug fixes to boot! Behind the scenes we are also working on modernizing the LibG codebase (our geometry wrapper that allows Dynamo to talk to this geometry kernel) to make it easier to maintain and improve.
-
-The second aspect of this is our Background Preview which is ran through the HelixToolkit. Our current iteration of Helix is a few years old now and requires a few older components, and while this is fine in and of itself, we are investigating upgrading Helix to make use of a whole slew of new improvements to Dynamo's graphical pipeline. In the not-to-distant future, expect to see better performance, less memory usage, smoother graphics through better anti-aliasing, and shader simplification.
 
 ## Performing at a High Level
 In the last quarter we focused on scale, empowering you through TuneUp (Our node runtime extension – set to be released early 2020) and collecting and profiling community collected workflows and we continue to have a strong focus on the performance of Dynamo. Dynamo has a bunch of performance bottlenecks that we are looking at starting to address in this quarter and we are exploring fixes to the interaction performance improvements at the user interface level, specific geometry performance improvements and improvements to the Virtual Machine that affect all graphs.
