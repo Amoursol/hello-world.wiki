@@ -27,8 +27,9 @@ In addition to this work on Dynamo’s core functionality we are actively suppor
 ## Lending a Helping Hand
 As we push to extend Dynamo into new hosts and new environments, the complexity of how nodes interact with each other increases - Dynamo Core has many hundreds of nodes as does DynamoRevit as does DynamoCivil3d and so on. How do they all interact? What node is appropriate to use when? How can you, as a user understand what will actually work, or end up without warnings? 
 
-We hear your pain and want to make sure that Dynamo is as simple and easy to understand as possible. To lower, or even remove the mental gymnastics needed to keep track of these complexities we are working on a **Nodal Autocomplete MVP (Minimal viable product)** that will offer node suggestions to a user based on port chosen and curate the potential options to only those with viable types! Expect to see a phased release of this feature as we seek to remove frustration from your daily Dynamo use. 
+We hear your pain and want to make sure that Dynamo is as simple and easy to understand as possible. To lower, or even remove the mental gymnastics needed to keep track of these complexities we are working on a **Nodal Autocomplete MVP (Minimal viable product)** that will offer node suggestions to a user based on port chosen and curate the potential options to only those with viable types! Expect to see a phased release of this feature as we seek to remove frustration from your daily Dynamo use that starts small, get's it out into your hands for testing and is subsequently iterated on and improved as we learn more about what you want to do with it.
 
+The node autocomplete feature will make your graph creation experience less prone to errors by eliminating nodes that cannot possibly work, allow you to build graphs faster and in a more intuitive way by only showing you relevant options at any given time and auto-wiring your chosen Node into the graph. Expect to be able to learn more about what nodes fit a given context as well as speed up graph building.  
 
 
 ## Performing at a High Level
