@@ -6,7 +6,7 @@ Over the last several months, we have had a strong focus on 4 areas:
 * Upgrading Dynamo's graphical framework
 * Modernizing Dynamo's code base 
 
-Our goal in this next few months is five-fold:
+Our goal in this next few months is four-fold:
 
 * Lowering the barrier to entry by allowing users to help themselves
 * Deliver a modern 3d graphics experience to users
@@ -22,14 +22,11 @@ As we push to extend Dynamo into new hosts and new environments, the complexity 
 
 We hear your pain and want to make sure that Dynamo is as simple and easy to understand as possible. To lower, or even remove the mental gymnastics needed to keep track of these complexities we are working on a **Nodal Autocomplete MVP (Minimal viable product)** that will offer node suggestions to a user based on port chosen and curate the potential options to only those with viable types. It will make your graph creation experience less prone to errors by eliminating nodes that cannot possibly work, allow you to build graphs faster and in a more intuitive way by only showing you contextually relevant options and automatically wiring your chosen node into the graph! Expect to see a phased release of this feature as we seek to remove frustration from your daily Dynamo use that starts small, gets it out into your hands for testing and is subsequently iterated on and improved as we learn more about what you want to do with it.
 
-We are also doing foundational work to express the [Dynamo Dictionary](https://dictionary.dynamobim.com/2/#/) inside Dynamo which will allow you to see each node in context with a sample file to build a greater understanding of how that node fits into the Dynamo ecosystem. Expect to see in context, in depth help around any node of your choosing! 
-
-Expect to be able to learn more about what nodes fit a given context as well as speed up graph building.  
+We are also doing foundational work to express the [Dynamo Dictionary](https://dictionary.dynamobim.com/2/#/) inside Dynamo which will allow you to see each node in context with a sample file to build a greater understanding of how that node fits into the Dynamo ecosystem. Expect to see in context, in depth help around any node of your choosing!  
 
 
 ## XXX
-* Making graph building faster, more intuitive and less prone to errors
-* Expose documentation inside Dynamo to lower the barrier to entry
+
 
 
 With the report on collection and profiling of real-world workflows by metaspace last quarter, we are consuming this report this quarter, prioritizing and then investigating the top few workflows that effect most Dynamo users. We will then pick at least one of these workflows to improve, such as slowness when opening a graph, panning and zoom lag in the canvas or improving the creation speed of objects from Dynamo into a host - expect to see a noticeable improvement to how Dynamo feels and operates!
