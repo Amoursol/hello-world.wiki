@@ -34,7 +34,7 @@ Historically Dynamo has used the .NET compatible IronPython interpreter (Little 
 As part of this work, we will be providing a **Python Migration Assistant** to help you transition your Python 2 code to Python 3 that will show you, visually, the difference between the old and the new. You as the author will get to choose to accept this migration or re-write your own code at will! In addition to the assistant itself, we will be providing **pop-up error messages upon graph open** and **extensive documentation** highlighting the shift so that you, your peers and your colleagues will understand the change - regardless of technical ability. If you consume Dynamo graphs and don't author, or live and breathe Python, you'll be able to either get help or help yourself move into this brave new world! 
 
 
-## Stream-lining[pointing, arcing...] the Graphical Experience
+## Stream-lining (pointing, arcing...) the Graphical Experience
 In order to deliver a more modern and streamlined 3d graphical experience, we have spent the better part of the past quarter upgrading our graphical framework [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit). This upgrade will allow Dynamo to continue playing nicely with our host integrations and provide an improved, more performant and smoother overall experience. 
 
 Dynamo uses the Helix Toolkit for the background preview that creates and renders geometry, helper objects and the geometry grid.
@@ -48,7 +48,9 @@ As we live in an every increasingly complex world, so too does Dynamo and in thi
 
 
 ## Ongoing work
-XXX
+We are continuing to deliver work that will **use simpler language** and **improve the overall performance** of Dynamo. This is in conjunction with **continual improvement to stability** by increasing our MBTF (Mean-time between failure... a fancy way of saying Dynamo works for longer before crashing) with a strong focus on fixing crashes and critical bugs. 
+
+As always we seek to improve the overall Dynamo experience by taking account of the [Dynamo Wishlist](https://github.com/DynamoDS/DynamoWishlist) for easy-wins and larger scope plays and pay close attention to the [Github Issues](https://github.com/DynamoDS/Dynamo/issues).
 
 # Where Dynamo is headed next
 ## North Star
