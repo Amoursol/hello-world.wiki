@@ -11,7 +11,7 @@ Our goal in this next few months is four-fold:
 * Contextual graph creation and in-product nodal documentation
 * Providing a secure and modern scripting experience in Python
 * Deliver a modern 3d graphics experience to users
-* Delivering secure software through threat models and automated vulnerability scans
+* Delivering secure software
 
 You can access all of our latest releases through Dynamo Sandbox (Our core technology environment targeted at the testing of new features, development and feedback) right now, or wait for your favourite host to integrate the newer versions of Dynamo in the near future!
 
@@ -37,8 +37,6 @@ As part of this work, we will be providing a **Python Migration Assistant** to h
 ## Stream-lining (pointing, arcing...) the Graphical Experience
 In order to deliver a more modern and streamlined 3d graphical experience, we have spent the better part of the past quarter upgrading our graphical framework [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit). This upgrade will allow Dynamo to continue playing nicely with our host integrations and provide an improved, more performant and smoother overall experience. 
 
-Dynamo uses the Helix Toolkit for the background preview that creates and renders geometry, helper objects and the geometry grid.
-
 Our first integration of the updated [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit) will seek to match the existing functionality in a parity play where the overall Dynamo experience is functionally similar to what we have today; we do not want to break your existing Dynamo experience! What we have done in this parity play is modernize our integration and improve many under-the-hood features such as shaders, lighting and dependency management. Expect this to surface itself in a slightly different visual experience, a faster and more performant workflow and a clean-up of the binaries (Extra things we ship to let Helix work). While we have not quantitatively measured performance yet our internal subjective testing feels faster and smoother! 
 
 Subsequent to this parity play, upgrading [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit) unlocks the ability for us to add new graphical features; possibilities are allowing users to set sun and shaders, camera angles, scaling of helper objects and so on. We will provide more clarity on this in the future.
@@ -50,14 +48,17 @@ As we live in an every increasingly complex world, so too does Dynamo and in thi
 ## Ongoing work
 We are continuing to deliver work that will **use simpler language** and **improve the overall performance** of Dynamo. This is in conjunction with **continual improvement to stability** by increasing our MBTF (Mean-time between failure... a fancy way of saying Dynamo works for longer before crashing) with a strong focus on fixing crashes and critical bugs. 
 
+Later in the year we will also explore follow-up work on the **Workspace References viewer**, which helps you install missing packages but could do so much more, and [TuneUp](https://dynamobim.org/tuneup-extension-explore-your-node-and-graph-execution-times/) that allows you to check the overall execution time of your graph as well as explore per-node timings. Both of these extensions are slated for deeper and broader functionality. 
+
 As always we seek to improve the overall Dynamo experience by taking account of the [Dynamo Wishlist](https://github.com/DynamoDS/DynamoWishlist) for easy-wins and larger scope plays and pay close attention to the [Github Issues](https://github.com/DynamoDS/Dynamo/issues).
+
 
 # Where Dynamo is headed next
 ## North Star
-XXX
+Our mission is to provide an inclusive, simple, coherent and capable visual programming environment for you – the people who make things. We are highly passionate about fostering a collaborative ecosystem for automation and computational design in which you can thrive. We want you to be able to learn from the broader community, to share your workflows within teams and across disciplines and to enable users of any level to find success.
 
 ## What's brewing on the horizon
-XXX
+
 
 # Why we chose to focus on this work
 XXX
