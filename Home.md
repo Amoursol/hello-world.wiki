@@ -25,13 +25,14 @@ We hear your pain and want to make sure that Dynamo is as simple and easy to und
 We are also doing foundational work to express the [Dynamo Dictionary](https://dictionary.dynamobim.com/2/#/) inside Dynamo which will allow you to see each node in context with a sample file to build a greater understanding of how that node fits into the Dynamo ecosystem. Expect to see in context, in depth help around any node of your choosing!  
 
 
-## Streamlining the Graphical Experience
-In order to deliver a more modern and streamlined 3d graphical experience, we have spent the better part of the past quarter upgrading our graphical famework, [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit). Dynamo uses the Helix Toolkit for XXX
+## Modernizing the Graphical Experience
+In order to deliver a more modern and streamlined 3d graphical experience, we have spent the better part of the past quarter upgrading our graphical framework [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit). This upgrade will allow Dynamo to continue playing nicely with our host integrations and provide an improved, more performant and smoother overall experience. 
 
-- Upgrading Helix will allow us to do XXX
-- Parity play - subsequent improvements 
+Dynamo uses the Helix Toolkit for the background preview that creates and renders geometry, helper objects and the geometry grid.
 
+Our first integration of the updated [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit) will seek to match the existing functionality in a parity play where the overall Dynamo experience is functionally similar to what we have today; we do not want to break your existing Dynamo experience! What we have done in this parity play is modernize our integration and improve many under-the-hood features such as shaders, lighting and dependency management. Expect this to surface itself in a slightly different visual experience, a faster and more performant workflow and a clean-up of the binaries (Extra things we ship to let Helix work). While we have not quantitatively measured performance yet our internal subjective testing feels faster and smoother! 
 
+Subsequent to this parity play, upgrading [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit) unlocks the ability for us to add new graphical features; possibilities are allowing users to set sun and shaders, camera angles, scaling of helper objects and so on. Expect more clarity on this in the future.
 
 ## XXX
 XXX
