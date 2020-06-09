@@ -58,10 +58,12 @@ As always we seek to improve the overall Dynamo experience by taking account of 
 Our mission is to provide an inclusive, simple, coherent and capable visual programming environment for you – the people who make things. We are highly passionate about fostering a collaborative ecosystem for automation and computational design in which you can thrive. We want you to be able to learn from the broader community, to share your workflows within teams and across disciplines and to enable users of any level to find success.
 
 ## What's brewing on the horizon
+We are looking at **lowering the barrier to entry** and **increasing the potential for success** in Dynamo; specifically, how can we take what Dynamo is and hone the rough edges, remove some of the frustrations and inconsistencies, surface the appropriate information at the appropriate time and get Dynamo to a place where it behaves more like you expect. 
 
+This follows on from our work around making Dynamo **simpler**, which is ongoing, and **smarter** with some specifically awesome stuff cooking under the hood right now! More information to come in the not-to-distant future on this one. 
 
 # Why we chose to focus on this work
-XXX
+This next set of work falls into the _modernization camp_ where we strive to improve the overall experience of Dynamo's outdated components that brings more performance, better graphics and new opportunities into the Dynamo space! We're also looking at a few new _awesome features_ to build upon what Dynamo can be and, as always, look to better your overall experience with Dynamo by fixing bugs and enhancing the stability and performance of Dynamo.
 
 # The wrapper
 This public roadmap is driving us towards a future where Dynamo provides a simple, coherent and capable platform for you to collaboratively design and build a better world. We want to empower you to encode knowledge, make better decisions and automate manual processes, and explore new ideas in the collaborative and inviting computational design ecosystem of Dynamo. We hope sharing this public roadmap with you gives some insight into what the team is working on and we welcome all of you to provide feedback on the Dynamo Forums.
