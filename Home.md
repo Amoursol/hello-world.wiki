@@ -12,7 +12,11 @@ Which simply means we will do our best to adhere to this roadmap but make no pro
 
 # TL:DR
 
-We have a three-fold focus of work in the current quarter; Node autocomplete (Contextual graph creation), upgrading Python to Python3 (Secure and modern scripting experience) and modernizing our 3d graphics experience. This is in conjunction with a strong focus on better stability, removal of rough edges and an increase in consistency. 
+We have a three-fold focus of work in the current quarter: 
+* Node autocomplete (Contextual graph creation)
+* Upgrading Python to Python3 (Secure and modern scripting experience)
+* Modernizing our 3d graphics experience. 
+This is in conjunction with a strong focus on better stability, removal of rough edges and an increase in consistency. 
 
 # What is Dynamo Core and where can I get it? 
 
