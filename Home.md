@@ -56,7 +56,7 @@ Our goal in this next few months is three-fold:
 
 You can access all of our latest releases through [Dynamo Sandbox](https://github.com/DynamoDS/Dynamo/releases) (Our core technology environment targeted at the testing of new features, development and feedback) right now, or wait for your favourite host to integrate the newer versions of Dynamo in the near future!   
 
-In addition to this work on Dynamo’s core functionality we are actively supporting and developing Dynamo integrations across and beyond the Autodesk Collection and, while we continue making Dynamo’s computation capabilities a shared interface across multiple applications, we have also been establishing a firm foundation for Dynamo in the regular Revit release and feature development process. 
+In addition to this work on Dynamo’s core functionality we are actively supporting and developing Dynamo integrations across and beyond the Autodesk AEC Collection and, while we continue making Dynamo’s computation capabilities a shared interface across multiple applications, we have also been establishing a firm foundation for Dynamo in the regular Revit release and feature development process. 
 
 ## When Knowledge is (not necessarily) Power 
 
@@ -68,7 +68,7 @@ We are also doing some foundational work to express the [Dynamo Dictionary](ht
 
 ## Unleashing the (pythonic) beast! 
 
-We want you to have the most powerful, modern and secure scripting experience inside of Dynamo. As such, we've listened to long-standing requests to **update Dynamo's expression of Python from version 2 to version 3**! About time right? Turns out it's a little trickier than simply integrating, but we've now scoped and are deeply immersed in a long project to upgrade from _IronPython2_ to _CPython3_. 
+We want you to have the most powerful, modern and current scripting experience inside of Dynamo. As such, we've listened to long-standing requests to **update Dynamo's expression of Python from version 2 to version 3**! About time right? Turns out it's a little trickier than simply integrating, but we've now scoped and are deeply immersed in a long project to upgrade from _IronPython2_ to _CPython3_. 
 
 Historically Dynamo has used the .NET compatible _IronPython_ interpreter (the little engine that allows you execute Python code inside of the Dynamo and Revit) but the Python 3 version of that [open-sourced project by IronLanguages](https://github.com/IronLanguages/ironpython3) is not yet ready for use, nor is there a release date. So, we are now moving to use the standard native Python interpreter, called _CPython_, that will continue to receive new features, maintenance and security patches as well as allow access to popular modern libraries such as NumPy, SciPy, Pandas, Keras and many more! Additionally, we are using the open source pythonNet bridge project to call the _CPython_ interpreter. 
 
