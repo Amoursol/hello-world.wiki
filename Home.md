@@ -51,7 +51,7 @@ Over the last several months, we have had a strong focus on four areas:
 Our goal in this next few months is three-fold: 
 
 * Contextual graph creation and in-product nodal documentation 
-* Providing a secure and modern scripting experience in Python 
+* Providing a modern scripting experience in Python 
 * Deliver a modern 3d graphics experience to users 
 
 You can access all of our latest releases through [Dynamo Sandbox](https://github.com/DynamoDS/Dynamo/releases) (Our core technology environment targeted at the testing of new features, development and feedback) right now, or wait for your favourite host to integrate the newer versions of Dynamo in the near future!   
